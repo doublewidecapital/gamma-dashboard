@@ -1,25 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 11:55 CT
+3-PART DAILY TRADING PLAN (^SPX) â€” 2026-12-12 15:17 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
 - Spot / VIX / RV21: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th) | RV21: 27.1%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.17B vs. Multi: $-69.54B)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.18B vs. Multi: $-68.7B)
 - Vanna & Charm: ACTIVE: Vanna Squeeze Triggered | Charm: Put Buyback Bid (Near Put Wall)
-- Net Dealer GEX: $-69.54B (88% Negative Gamma)
+- Net Dealer GEX: $-68.7B (87% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7075 (55.8M), 7110 (35.3M)
+- Primary Resistance (Call Walls): 7075 (57.8M), 7110 (33.3M)
 - Gamma Flip Level: 7,225.16
-- Primary Support (Put Walls): 7060 (215.5M), 7075 (185.9M)
+- Primary Support (Put Walls): 7060 (223.0M), 7075 (192.3M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-14 (2DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
-  * Strikes: 7060/7045 | Mid Price: $5.56 Credit | Net Delta: +0.05Δ
+  * Strikes: 7060/7045 | Mid Price: $5.56 Credit | Net Delta: +0.05Î”
   * Max Profit: $556 | Max Risk: $944 | Breakeven: 7,054.44
   * Rationale: Anchored at 7060 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7060 Put Wall.
 - Base Case Invalidation: Reclaim and hold above the gamma flip (7,225.16).
 
-RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
+RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Optionsâ€”particularly 0DTE contractsâ€”involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
