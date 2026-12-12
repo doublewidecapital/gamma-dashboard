@@ -1,21 +1,21 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 08:09 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 08:24 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
 - Spot / VIX: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th)
 - Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
-- 0DTE vs Multi-Expiry Divergence: Ironclad Compression (0DTE + / Multi +) (0DTE GEX: $0.15B vs Multi-Expiry GEX: $3.93B)
+- 0DTE vs Multi-Expiry Divergence: Ironclad Compression (0DTE + / Multi +) (0DTE GEX: $0.15B vs Multi-Expiry GEX: $3.9B)
 - Crowded Hedge Unwind / Vanna Squeeze: INACTIVE: Normal Positioning — Put skew (25D RR 0.6%) and IV percentile (85th) are below crowded-hedge squeeze thresholds.
 - Spot-Relative Charm Bias: Charm: Call Unwind Drag (Near Call Wall) — Spot (7,066.17) is closer to 7070 Call Wall (3.8 pts) than 7050 Put Wall (16.2 pts); decaying OTM/ATM call deltas force dealers to sell long futures hedges into the close.
-- Net Dealer GEX: $3.93B (2% Negative Gamma)
+- Net Dealer GEX: $3.9B (2% Negative Gamma)
 - Flow & Skew Read: Call/Put Pressure -0.134 | 25D Risk Reversal 0.6%
 - Structural Takeaway: Dealers are net long gamma, buying dips and selling rips to compress realized volatility. 0DTE and structural gamma reinforce pinning strikes; realized volatility stays tightly compressed.
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7070 (133.9M), 7075 (20.3M)
+- Primary Resistance (Call Walls): 7070 (131.4M), 7075 (19.6M)
 - Multi-Expiry Gamma Flip: 6,225.00 | 0DTE Gamma Flip: 7,070.00
-- Primary Support (Put Walls): 7050 (0.6M), 7030 (0.0M)
+- Primary Support (Put Walls): 7050 (0.5M), 7030 (0.0M)
 
 PART 3: EXECUTION SCENARIOS & INVALIDATION
 - Bullish Scenario: Buy pullbacks toward Put Support for a slow vanna/charm grind toward 7,070.
