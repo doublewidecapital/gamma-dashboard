@@ -1,18 +1,18 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 15:34 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 15:42 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
 - Spot / VIX / RV21: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th) | RV21: 27.1%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.18B vs. Multi: $-71.63B)
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.18B vs. Multi: $-68.6B)
 - Vanna & Charm: ACTIVE: Vanna Squeeze Triggered | Charm: Put Buyback Bid (Near Put Wall)
-- Net Dealer GEX: $-71.63B (87% Negative Gamma)
+- Net Dealer GEX: $-68.6B (87% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7075 (57.9M), 7110 (33.2M)
+- Primary Resistance (Call Walls): 7075 (58.0M), 7110 (33.1M)
 - Gamma Flip Level: 7,225.16
-- Primary Support (Put Walls): 7060 (223.7M), 7075 (192.9M)
+- Primary Support (Put Walls): 7060 (224.0M), 7075 (193.1M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
 - Primary 0DTE Structure [2026-12-14 (2DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
