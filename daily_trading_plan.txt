@@ -1,31 +1,25 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 09:10 CT [Off-Hours / Last Close Fallback]
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 09:30 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
-- Spot / VIX: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th)
+- Spot / VIX / RV21: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th) | RV21: 27.1%
 - Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
-- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-1.75B vs. Multi: $-1.52B)
-- Vanna Squeeze Trigger: ACTIVE: Vanna Squeeze Triggered — VIX is rolling over (-2.98) while spot holds above 7,060 Put Wall; IV crush forces dealer buybacks toward 7,070.
-- Spot-Relative Charm: Charm: Call Unwind Drag (Near Call Wall) — Spot (7,066.17) sits closer to 7,070 Call Wall (3.8 pts) than 7,060 Put Wall (6.2 pts); decaying call deltas force dealers to sell long futures into the close.
-- Net Dealer GEX: $-1.52B (58% Negative Gamma)
-- Flow & Skew Read: Call/Put Pressure -0.134 | 25D Risk Reversal 23.1%
-- Structural Takeaway: Dealers are net short gamma with elevated put skew; they sell into weakness and amplify range expansion. Both 0DTE and structural gamma are net short; breaks of walls trigger cascading liquidity air pockets.
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-2.17B vs. Multi: $-70.12B)
+- Vanna & Charm: ACTIVE: Vanna Squeeze Triggered | Charm: Put Buyback Bid (Near Put Wall)
+- Net Dealer GEX: $-70.12B (88% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7070 (123.7M), 7075 (17.7M)
-- Multi-Expiry Gamma Flip: 6,225.00 | 0DTE Gamma Flip: 7,136.83
-- Primary Support (Put Walls): 7060 (210.0M), 7075 (181.1M)
+- Primary Resistance (Call Walls): 7075 (54.6M), 7110 (36.6M)
+- Gamma Flip Level: 7,225.16
+- Primary Support (Put Walls): 7060 (210.6M), 7075 (181.6M)
 
-PART 3: EXECUTION SCENARIOS, 0DTE STRUCTURES & INVALIDATION
-- Primary 0DTE Structure [2026-12-14 (2DTE) | 10-15pt Rule]: Bullish Put Credit Spread (Vanna Squeeze Support)
-  * Strikes: 7060/7045 (15pt) | Mid Price: $5.56 Credit | Net Delta: +0.47Δ
-  * Quality Gate: PASS (>= $1.50 min credit for 15pt width)
+PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
+- Primary 0DTE Structure [2026-12-14 (2DTE)]: Bullish Put Credit Spread (15-pt Width) [PASS]
+  * Strikes: 7060/7045 | Mid Price: $5.56 Credit | Net Delta: +0.05Δ
   * Max Profit: $556 | Max Risk: $944 | Breakeven: 7,054.44
-  * Rationale: Short put anchored at/below 7060 Put Wall harvests elevated skew as VIX crushes.
-  * Structure Invalidation: 15m acceptance below 7060 Put Wall.
-- Base Case Invalidation: Reclaim and hold above the gamma flip (6,225.00).
+  * Rationale: Anchored at 7060 Put Wall to harvest skew as VIX crushes. | Invalidation: 15m acceptance below 7060 Put Wall.
+- Base Case Invalidation: Reclaim and hold above the gamma flip (7,225.16).
 
---------------------------------------------------------------------
-RISK DISCLAIMER: This dashboard, its dealer gamma/vanna/charm metrics, and any example 0DTE option structures are provided strictly for educational and informational purposes only and do not constitute financial, investment, or trading advice. Options trading—especially zero-days-to-expiration (0DTE) contracts—involves substantial risk of loss and is not suitable for all investors. Public market data feeds may be delayed or differ from live broker execution quotes. Always verify live prices, liquidity, and margin requirements with your broker before placing any trade.
+RISK DISCLAIMER: This dashboard and daily trading plan are provided strictly for informational and educational purposes only and do not constitute investment, financial, or trading advice. Options—particularly 0DTE contracts—involve substantial risk of loss and are not suitable for all investors. Market data may be delayed; always verify live quotes, spreads, and liquidity with your broker prior to executing any trade.
 ====================================================================
