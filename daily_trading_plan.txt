@@ -1,28 +1,31 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 08:55 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 09:10 CT [Off-Hours / Last Close Fallback]
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
 - Spot / VIX: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th)
-- Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
-- 0DTE vs. Multi-Expiry Divergence: Ironclad Compression (0DTE + / Multi +) (0DTE: $0.14B vs. Multi: $3.83B)
-- Crowded Hedge Unwind / Vanna Squeeze: INACTIVE: Normal Positioning — Put skew and IV percentile are below crowded-hedge thresholds; standard gamma wall mechanics govern intraday flow.
-- Spot-Relative Charm Bias: Charm: Call Unwind Drag (Near Call Wall) — Spot sits closer to the 7070 Call Wall (3.8 pts away vs. 16.2 pts to Put Wall); afternoon call delta decay forces dealers to sell long futures hedges into the close.
-- Net Dealer GEX: $3.83B (2% Negative Gamma)
-- Flow & Skew Read: Call/Put Pressure -0.134 | 25D Risk Reversal 0.6%
-- Structural Takeaway: Dealers are net long gamma; they buy dips and sell rips, suppressing volatility and pulling price toward max-gamma walls. Both 0DTE and multi-expiry gamma reinforce the same pinning strikes; realized volatility stays compressed.
+- Base Case Regime: Negative Gamma + Crowded Hedging: Fragile, Put Walls Are Magnets
+- 0DTE vs. Multi-Expiry: Volatility Amplifier (0DTE - / Multi -) (0DTE: $-1.75B vs. Multi: $-1.52B)
+- Vanna Squeeze Trigger: ACTIVE: Vanna Squeeze Triggered — VIX is rolling over (-2.98) while spot holds above 7,060 Put Wall; IV crush forces dealer buybacks toward 7,070.
+- Spot-Relative Charm: Charm: Call Unwind Drag (Near Call Wall) — Spot (7,066.17) sits closer to 7,070 Call Wall (3.8 pts) than 7,060 Put Wall (6.2 pts); decaying call deltas force dealers to sell long futures into the close.
+- Net Dealer GEX: $-1.52B (58% Negative Gamma)
+- Flow & Skew Read: Call/Put Pressure -0.134 | 25D Risk Reversal 23.1%
+- Structural Takeaway: Dealers are net short gamma with elevated put skew; they sell into weakness and amplify range expansion. Both 0DTE and structural gamma are net short; breaks of walls trigger cascading liquidity air pockets.
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7070 (126.2M), 7075 (18.3M)
-- Multi-Expiry Gamma Flip: 6,225.00 | 0DTE Gamma Flip: 7,070.00
-- Primary Support (Put Walls): 7050 (0.5M), 7030 (0.0M)
+- Primary Resistance (Call Walls): 7070 (123.7M), 7075 (17.7M)
+- Multi-Expiry Gamma Flip: 6,225.00 | 0DTE Gamma Flip: 7,136.83
+- Primary Support (Put Walls): 7060 (210.0M), 7075 (181.1M)
 
-PART 3: EXECUTION SCENARIOS & ALIGNED 0DTE STRUCTURES
-- Bullish Scenario: Reclaim 6,225.00 or bounce off major Put Wall (7050) on vanna/IV crush -> target 7070.
-- Bearish Scenario: Acceptance below primary Put Wall (7050) -> accelerated liquidity vacuum toward lower put strikes.
-- Primary 0DTE Structure: Bearish Call Credit Spread (Call Wall Pin & Charm Fade) -> Sell 7070 Call / Buy 7085 Call
-- Live Chain Pricing & Greeks: 2DTE (2026-12-14) | Sell 7070C (+0.03Δ) / Buy 7085C (+0.00Δ) | Est. Credit: $8.40 ($840 max profit / $660 max risk) | Breakeven: 7,078.40 | Net Delta: -0.033Δ
-- Structure Invalidation: High-volume acceptance above 7070.
-- Secondary 0DTE Structure: Iron Condor (7035/7050 Puts & 7070/7085 Calls) if range compresses.
-- Base Case Invalidation: Break and hold below the gamma flip (6,225.00).
+PART 3: EXECUTION SCENARIOS, 0DTE STRUCTURES & INVALIDATION
+- Primary 0DTE Structure [2026-12-14 (2DTE) | 10-15pt Rule]: Bullish Put Credit Spread (Vanna Squeeze Support)
+  * Strikes: 7060/7045 (15pt) | Mid Price: $5.56 Credit | Net Delta: +0.47Δ
+  * Quality Gate: PASS (>= $1.50 min credit for 15pt width)
+  * Max Profit: $556 | Max Risk: $944 | Breakeven: 7,054.44
+  * Rationale: Short put anchored at/below 7060 Put Wall harvests elevated skew as VIX crushes.
+  * Structure Invalidation: 15m acceptance below 7060 Put Wall.
+- Base Case Invalidation: Reclaim and hold above the gamma flip (6,225.00).
+
+--------------------------------------------------------------------
+RISK DISCLAIMER: This dashboard, its dealer gamma/vanna/charm metrics, and any example 0DTE option structures are provided strictly for educational and informational purposes only and do not constitute financial, investment, or trading advice. Options trading—especially zero-days-to-expiration (0DTE) contracts—involves substantial risk of loss and is not suitable for all investors. Public market data feeds may be delayed or differ from live broker execution quotes. Always verify live prices, liquidity, and margin requirements with your broker before placing any trade.
 ====================================================================
