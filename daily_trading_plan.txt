@@ -1,5 +1,5 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 15:54 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 15:56 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
@@ -10,8 +10,8 @@ PART 1: MARKET CONTEXT & OPEN PREP
 - Net Dealer GEX: $-85.95B (81% Negative Gamma)
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7075 (58.1M), 7110 (32.9M)
-- Gamma Flip Level: 7,225.16
+- Primary Resistance (Call Walls): 7075 (58.2M), 7110 (32.9M)
+- Gamma Flip Level: 7,219.55
 - Primary Support (Put Walls): 7060 (224.5M), 7075 (193.6M)
 
 PART 3: EXECUTION SCENARIOS & 0DTE STRUCTURE
