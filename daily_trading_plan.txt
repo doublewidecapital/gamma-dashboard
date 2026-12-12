@@ -1,24 +1,28 @@
 ====================================================================
-3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 08:24 CT
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 08:55 CT
 ====================================================================
 
 PART 1: MARKET CONTEXT & OPEN PREP
 - Spot / VIX: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th)
 - Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
-- 0DTE vs Multi-Expiry Divergence: Ironclad Compression (0DTE + / Multi +) (0DTE GEX: $0.15B vs Multi-Expiry GEX: $3.9B)
-- Crowded Hedge Unwind / Vanna Squeeze: INACTIVE: Normal Positioning — Put skew (25D RR 0.6%) and IV percentile (85th) are below crowded-hedge squeeze thresholds.
-- Spot-Relative Charm Bias: Charm: Call Unwind Drag (Near Call Wall) — Spot (7,066.17) is closer to 7070 Call Wall (3.8 pts) than 7050 Put Wall (16.2 pts); decaying OTM/ATM call deltas force dealers to sell long futures hedges into the close.
-- Net Dealer GEX: $3.9B (2% Negative Gamma)
+- 0DTE vs. Multi-Expiry Divergence: Ironclad Compression (0DTE + / Multi +) (0DTE: $0.14B vs. Multi: $3.83B)
+- Crowded Hedge Unwind / Vanna Squeeze: INACTIVE: Normal Positioning — Put skew and IV percentile are below crowded-hedge thresholds; standard gamma wall mechanics govern intraday flow.
+- Spot-Relative Charm Bias: Charm: Call Unwind Drag (Near Call Wall) — Spot sits closer to the 7070 Call Wall (3.8 pts away vs. 16.2 pts to Put Wall); afternoon call delta decay forces dealers to sell long futures hedges into the close.
+- Net Dealer GEX: $3.83B (2% Negative Gamma)
 - Flow & Skew Read: Call/Put Pressure -0.134 | 25D Risk Reversal 0.6%
-- Structural Takeaway: Dealers are net long gamma, buying dips and selling rips to compress realized volatility. 0DTE and structural gamma reinforce pinning strikes; realized volatility stays tightly compressed.
+- Structural Takeaway: Dealers are net long gamma; they buy dips and sell rips, suppressing volatility and pulling price toward max-gamma walls. Both 0DTE and multi-expiry gamma reinforce the same pinning strikes; realized volatility stays compressed.
 
 PART 2: CRITICAL PIVOT ZONES
-- Primary Resistance (Call Walls): 7070 (131.4M), 7075 (19.6M)
+- Primary Resistance (Call Walls): 7070 (126.2M), 7075 (18.3M)
 - Multi-Expiry Gamma Flip: 6,225.00 | 0DTE Gamma Flip: 7,070.00
 - Primary Support (Put Walls): 7050 (0.5M), 7030 (0.0M)
 
-PART 3: EXECUTION SCENARIOS & INVALIDATION
-- Bullish Scenario: Buy pullbacks toward Put Support for a slow vanna/charm grind toward 7,070.
-- Bearish Scenario: Fade rallies into 7,070 unless spot breaks and holds below 6,225.00.
+PART 3: EXECUTION SCENARIOS & ALIGNED 0DTE STRUCTURES
+- Bullish Scenario: Reclaim 6,225.00 or bounce off major Put Wall (7050) on vanna/IV crush -> target 7070.
+- Bearish Scenario: Acceptance below primary Put Wall (7050) -> accelerated liquidity vacuum toward lower put strikes.
+- Primary 0DTE Structure: Bearish Call Credit Spread (Call Wall Pin & Charm Fade) -> Sell 7070 Call / Buy 7085 Call
+- Live Chain Pricing & Greeks: 2DTE (2026-12-14) | Sell 7070C (+0.03Δ) / Buy 7085C (+0.00Δ) | Est. Credit: $8.40 ($840 max profit / $660 max risk) | Breakeven: 7,078.40 | Net Delta: -0.033Δ
+- Structure Invalidation: High-volume acceptance above 7070.
+- Secondary 0DTE Structure: Iron Condor (7035/7050 Puts & 7070/7085 Calls) if range compresses.
 - Base Case Invalidation: Break and hold below the gamma flip (6,225.00).
 ====================================================================

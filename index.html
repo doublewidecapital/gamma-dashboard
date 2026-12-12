@@ -3,50 +3,46 @@
 <head>
 <meta charset="UTF-8">
 <meta http-equiv="refresh" content="300">
-<title>Options Reaction Framework & 3-Part Daily Plan</title>
+<title>Options Reaction Framework &amp; 3-Part Daily Plan</title>
 <style>
-  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0f19; color: #f3f4f6; padding: 20px; margin: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0b0f19; color: #f1f5f9; padding: 24px; margin: 0; }
   .container { max-width: 1140px; margin: 0 auto; background: #111827; border: 1px solid #1f2937; border-radius: 12px; padding: 22px; box-shadow: 0 10px 25px rgba(0,0,0,0.45); }
   .header-row { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px; }
-  h2 { margin: 0; font-size: 19px; color: #f9fafb; letter-spacing: -0.01em; }
-  .subtitle { color: #9ca3af; font-size: 13px; margin: 4px 0 14px; }
+  h2 { margin: 0; font-size: 19px; color: #f8fafc; }
+  .subtitle { color: #94a3b8; font-size: 13px; margin: 4px 0 14px; }
   .badges { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
-  .badge { font-size: 12px; font-weight: 600; padding: 5px 10px; border-radius: 6px; border: 1px solid #374151; background: #1f2937; color: #e5e7eb; }
-  .badge-amber { background: rgba(245, 158, 11, 0.14); color: #fbbf24; border-color: rgba(245, 158, 11, 0.35); }
-  .badge-rose { background: rgba(244, 63, 94, 0.14); color: #fb7185; border-color: rgba(244, 63, 94, 0.35); }
-  .badge-blue { background: rgba(59, 130, 246, 0.14); color: #60a5fa; border-color: rgba(59, 130, 246, 0.35); }
-  .badge-green { background: rgba(34, 197, 94, 0.14); color: #4ade80; border-color: rgba(34, 197, 94, 0.35); }
+  .badge { font-size: 12px; font-weight: 600; padding: 4px 10px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #e2e8f0; }
+  .badge-amber { background: rgba(245, 158, 11, 0.16); color: #fbbf24; border-color: rgba(245, 158, 11, 0.4); }
+  .badge-rose { background: rgba(244, 63, 94, 0.16); color: #fb7185; border-color: rgba(244, 63, 94, 0.4); }
+  .badge-green { background: rgba(34, 197, 94, 0.16); color: #4ade80; border-color: rgba(34, 197, 94, 0.4); }
   .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
   .card { border: 1px solid #1f2937; border-radius: 10px; padding: 15px; background: #161e2e; }
-  .card-title { font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; color: #9ca3af; margin-bottom: 8px; }
-  .highlight-text { font-size: 15px; font-weight: 700; color: #4ade80; margin-bottom: 6px; }
-  .muted { font-size: 12px; color: #9ca3af; line-height: 1.45; }
-  .pill { display: inline-block; background: #1f2937; border: 1px solid #374151; padding: 3px 8px; border-radius: 4px; font-size: 11px; margin-right: 6px; color: #d1d5db; }
+  .card-wide { grid-column: 1 / -1; border: 1px solid #1f2937; border-radius: 10px; padding: 15px; background: #161e2e; }
+  .card-title { font-size: 13px; font-weight: 600; color: #94a3b8; margin-bottom: 8px; text-transform: uppercase; letter-spacing: 0.03em; }
+  .highlight-text { font-size: 15px; font-weight: 700; color: #22c55e; margin-bottom: 6px; }
+  .muted { font-size: 12px; color: #94a3b8; }
+  .pill { display: inline-block; background: #1e293b; border: 1px solid #334155; padding: 3px 8px; border-radius: 4px; font-size: 11px; margin-right: 6px; color: #cbd5e1; }
+  .pricing-strip { margin-top: 10px; padding: 10px 12px; background: #0f172a; border: 1px solid #334155; border-radius: 8px; font-size: 12px; line-height: 1.65; color: #e2e8f0; }
   .divider { border-top: 1px solid #1f2937; margin: 20px 0; }
   .lower-grid { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; }
   .flow-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 10px; }
   .flow-card { border: 1px solid #1f2937; border-radius: 8px; padding: 12px; background: #161e2e; }
-  .flow-title { font-size: 13px; font-weight: 700; color: #f3f4f6; margin-bottom: 4px; }
-  .flow-metric { font-size: 12px; font-weight: 600; color: #60a5fa; margin-bottom: 6px; }
+  .flow-title { font-size: 13px; font-weight: 700; color: #f1f5f9; margin-bottom: 4px; }
+  .flow-metric { font-size: 12px; font-weight: 600; color: #38bdf8; margin-bottom: 6px; }
   .skew-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 10px; }
-  .skew-val { font-size: 20px; font-weight: 700; color: #f9fafb; margin-top: 6px; }
-  .plan-box { margin-top: 20px; border: 1px solid #374151; border-radius: 10px; padding: 18px; background: #0f1623; }
-  .plan-section { margin-bottom: 14px; }
-  .plan-section h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: #60a5fa; }
-  .plan-section ul { margin: 0; padding-left: 18px; font-size: 13px; color: #d1d5db; line-height: 1.55; }
-  .plan-section strong { color: #f9fafb; }
-  @media (max-width: 820px) {
-    .grid-2, .lower-grid, .flow-grid { grid-template-columns: 1fr; }
-  }
+  .skew-val { font-size: 19px; font-weight: 700; color: #f8fafc; margin-top: 6px; }
+  .plan-box { margin-top: 20px; border: 1px solid #334155; border-radius: 10px; padding: 16px; background: #0f172a; }
+  pre { white-space: pre-wrap; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 12.5px; line-height: 1.55; margin: 0; color: #e2e8f0; }
+  @media (max-width: 820px) { .grid-2, .lower-grid, .flow-grid { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <div class="container">
   <div class="header-row">
     <h2>Reaction Framework (^SPX)</h2>
-    <span class="muted">Spot: <strong style="color:#f9fafb;">7,066.17</strong> | VIX: <strong style="color:#f9fafb;">23.25 (-2.98)</strong> | Updated: 2026-12-12 08:24 CT</span>
+    <span class="muted">Spot: <strong style="color:#f8fafc;">7,066.17</strong> | VIX: <strong style="color:#f8fafc;">23.25 (-2.98)</strong> | Updated: 2026-12-12 08:55 CT</span>
   </div>
-  <div class="subtitle">Base case scenario, structural drivers, and failure triggers (Auto-refreshes every 5 min).</div>
+  <div class="subtitle">Base case scenario, structural drivers, aligned 0DTE structures, and failure triggers (Auto-refreshes every 5 min).</div>
 
   <div class="badges">
     <span class="badge badge-amber">Vol Rich</span>
@@ -63,50 +59,69 @@
     <div class="card">
       <div class="card-title">Base Case</div>
       <div class="highlight-text">Positive Gamma + Vol Crush: Pin & Grind</div>
-      <div class="muted"><strong style="color:#e5e7eb;">Invalidated if:</strong> Break and hold below the gamma flip (6,225.00).</div>
+      <div class="muted"><strong style="color:#cbd5e1;">Invalidated if:</strong> Break and hold below the gamma flip (6,225.00).</div>
     </div>
 
     <div class="card">
       <div class="card-title">Positioning Regime</div>
-      <div style="font-size:14px; margin-bottom:10px; color:#e5e7eb;">
+      <div style="font-size:14px; margin-bottom:8px; color:#e2e8f0;">
         <strong style="color:#fb923c;">Crowded hedging</strong> Defensive / downside protection bid &bull; pressure 18/100
       </div>
       <div>
         <span class="pill">IV pctl 85</span>
-        <span class="pill">Net GEX $3.9B</span>
+        <span class="pill">Net GEX $3.83B</span>
         <span class="pill">Call vs Put Pressure -0.134</span>
       </div>
     </div>
 
     <div class="card">
       <div class="card-title">Key Gamma Levels (nearest expiry)</div>
-      <div style="font-size:13px; margin-bottom:6px; color:#e5e7eb;"><strong style="color:#fb7185;">Resist:</strong> 7070 (131.4M), 7075 (19.6M)</div>
-      <div style="font-size:13px; color:#e5e7eb;"><strong style="color:#4ade80;">Support:</strong> 7050 (0.5M), 7030 (0.0M)</div>
+      <div style="font-size:13px; margin-bottom:4px; color:#e2e8f0;"><strong>Resist:</strong> 7070 (126.2M), 7075 (18.3M)</div>
+      <div style="font-size:13px; color:#e2e8f0;"><strong>Support:</strong> 7050 (0.5M), 7030 (0.0M)</div>
     </div>
 
     <div class="card">
       <div class="card-title">0DTE vs. Multi-Expiry Divergence</div>
-      <div style="font-size:14px; margin-bottom:6px;">
-        <strong style="color:#4ade80;">Ironclad Compression (0DTE + / Multi +)</strong>
-        <span class="muted" style="margin-left:8px;">0DTE: $0.15B vs. Multi: $3.9B (2% neg)</span>
+      <div style="font-size:14px; margin-bottom:4px; color:#f8fafc;">
+        <strong>Ironclad Compression (0DTE + / Multi +)</strong>
+        <span class="muted" style="margin-left:8px;">0DTE: $0.14B vs. Multi: $3.83B (2% neg)</span>
       </div>
-      <div class="muted">0DTE and structural gamma reinforce pinning strikes; realized volatility stays tightly compressed.</div>
+      <div class="muted">Both 0DTE and multi-expiry gamma reinforce the same pinning strikes; realized volatility stays compressed.</div>
     </div>
 
-    <div class="card">
+    <div class="card-wide">
       <div class="card-title">Crowded Hedge Unwind / Vanna Squeeze Trigger</div>
-      <div style="font-size:14px; margin-bottom:6px;">
-        <strong style="color:#9ca3af;">INACTIVE: Normal Positioning</strong>
+      <div style="font-size:14px; margin-bottom:4px; color:#f8fafc;">
+        <strong>INACTIVE: Normal Positioning</strong>
+        <span class="muted" style="margin-left:8px;">25D Risk Reversal: 0.6% | VIX: 23.25 (-2.98) | IV Pctl: 85th</span>
       </div>
-      <div class="muted">Put skew (25D RR 0.6%) and IV percentile (85th) are below crowded-hedge squeeze thresholds.</div>
+      <div class="muted">Put skew and IV percentile are below crowded-hedge thresholds; standard gamma wall mechanics govern intraday flow.</div>
     </div>
 
-    <div class="card">
+    <div class="card-wide">
       <div class="card-title">Spot-Relative Charm Bias (Afternoon Delta Decay)</div>
-      <div style="font-size:14px; margin-bottom:6px;">
-        <strong style="color:#fb7185;">Charm: Call Unwind Drag (Near Call Wall)</strong>
+      <div style="font-size:14px; margin-bottom:4px; color:#f8fafc;">
+        <strong>Charm: Call Unwind Drag (Near Call Wall)</strong>
       </div>
-      <div class="muted">Spot (7,066.17) is closer to 7070 Call Wall (3.8 pts) than 7050 Put Wall (16.2 pts); decaying OTM/ATM call deltas force dealers to sell long futures hedges into the close.</div>
+      <div class="muted">Spot sits closer to the 7070 Call Wall (3.8 pts away vs. 16.2 pts to Put Wall); afternoon call delta decay forces dealers to sell long futures hedges into the close.</div>
+    </div>
+
+    <div class="card-wide">
+      <div class="card-title">Regime-Aligned 0DTE Structural Playbook &amp; Live Chain Pricing</div>
+      <div style="font-size:14px; margin-bottom:4px; color:#f8fafc;">
+        <strong>Primary Setup:</strong> Bearish Call Credit Spread (Call Wall Pin & Charm Fade) &mdash; <span style="color:#38bdf8;">Sell 7070 Call / Buy 7085 Call</span>
+      </div>
+      <div class="muted" style="margin-bottom:4px;"><strong style="color:#cbd5e1;">Dealer Tailwind:</strong> Positive dealer gamma caps upside at 7070 while afternoon call delta decay forces dealers to sell long hedges.</div>
+      <div class="muted" style="margin-bottom:4px;"><strong style="color:#cbd5e1;">Invalidation:</strong> High-volume acceptance above 7070.</div>
+      <div class="muted"><strong style="color:#cbd5e1;">Alternative Setup:</strong> Iron Condor (7035/7050 Puts & 7070/7085 Calls) if range compresses.</div>
+      
+        <div class="pricing-strip">
+          <div><span class="muted">Expiry / Filter:</span> <strong>2DTE (2026-12-14)</strong></div>
+          <div><span class="muted">Contract Legs &amp; Deltas:</span> <strong>Sell 7070C (+0.03Δ) / Buy 7085C (+0.00Δ)</strong></div>
+          <div><span class="muted">Pricing &amp; Risk/Reward:</span> <strong style="color:#38bdf8;">Est. Credit: $8.40 ($840 max profit / $660 max risk)</strong></div>
+          <div><span class="muted">Breakeven:</span> <strong>7,078.40</strong> &bull; <span class="muted">Net Position Delta:</span> <strong>-0.033Δ</strong></div>
+        </div>
+        
     </div>
   </div>
 
@@ -114,7 +129,7 @@
 
   <div class="lower-grid">
     <div>
-      <div style="font-weight:700; font-size:15px; color:#f9fafb;">Options Flow Diagnostics</div>
+      <div style="font-weight:700; font-size:15px; color:#f8fafc;">Options Flow Diagnostics</div>
       <div class="muted">NOTE: Volume-based metrics stabilize later in the session as trading activity accumulates.</div>
       <div class="flow-grid">
         <div class="flow-card">
@@ -125,7 +140,7 @@
         <div class="flow-card">
           <div class="flow-title">Short-dated flow</div>
           <div class="flow-metric">Short-DTE Call Share 43%</div>
-          <div class="muted">Share of 0-2 DTE option volume concentrated in calls.</div>
+          <div class="muted">Share of 0–2 DTE option volume concentrated in calls.</div>
         </div>
         <div class="flow-card">
           <div class="flow-title">Flow balance</div>
@@ -134,7 +149,7 @@
         </div>
         <div class="flow-card">
           <div class="flow-title">Lotto turnover</div>
-          <div class="flow-metric">Lotto Turnover vs OI 1.18</div>
+          <div class="flow-metric">Lotto Turnover vs OI 0.29</div>
           <div class="muted">Volume relative to open interest in low-delta (&le;0.15) calls.</div>
         </div>
         <div class="flow-card">
@@ -151,7 +166,7 @@
     </div>
 
     <div>
-      <div style="font-weight:700; font-size:15px; color:#f9fafb;">Skew Measures</div>
+      <div style="font-weight:700; font-size:15px; color:#f8fafc;">Skew Measures</div>
       <div class="muted">&nbsp;</div>
       <div class="skew-grid">
         <div class="card">
@@ -169,39 +184,36 @@
   </div>
 
   <div class="plan-box">
-    <div style="font-weight:700; font-size:15px; color:#f9fafb; margin-bottom:12px;">3-Part Daily Trading Plan (^SPX)</div>
+    <div style="font-weight:700; font-size:14px; margin-bottom:10px; color:#38bdf8;">Generated 3-Part Daily Trading Plan</div>
+    <pre>====================================================================
+3-PART DAILY TRADING PLAN (^SPX) — 2026-12-12 08:55 CT
+====================================================================
 
-    <div class="plan-section">
-      <h4>Part 1: Market Context &amp; Open Prep</h4>
-      <ul>
-        <li><strong>Spot / VIX:</strong> 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th)</li>
-        <li><strong>Base Case Regime:</strong> Positive Gamma + Vol Crush: Pin & Grind</li>
-        <li><strong>0DTE vs. Multi-Expiry Divergence:</strong> Ironclad Compression (0DTE + / Multi +) (0DTE: $0.15B vs. Multi: $3.9B)</li>
-        <li><strong>Crowded Hedge Unwind / Vanna Squeeze:</strong> INACTIVE: Normal Positioning &mdash; Put skew (25D RR 0.6%) and IV percentile (85th) are below crowded-hedge squeeze thresholds.</li>
-        <li><strong>Spot-Relative Charm Bias:</strong> Charm: Call Unwind Drag (Near Call Wall) &mdash; Spot (7,066.17) is closer to 7070 Call Wall (3.8 pts) than 7050 Put Wall (16.2 pts); decaying OTM/ATM call deltas force dealers to sell long futures hedges into the close.</li>
-        <li><strong>Net Dealer GEX:</strong> $3.9B (2% Negative Gamma)</li>
-        <li><strong>Flow &amp; Skew Read:</strong> Call/Put Pressure -0.134 | 25D Risk Reversal 0.6%</li>
-        <li><strong>Structural Takeaway:</strong> Dealers are net long gamma, buying dips and selling rips to compress realized volatility. 0DTE and structural gamma reinforce pinning strikes; realized volatility stays tightly compressed.</li>
-      </ul>
-    </div>
+PART 1: MARKET CONTEXT & OPEN PREP
+- Spot / VIX: 7,066.17 | VIX 23.25 (-2.98, IV Pctl: 85th)
+- Base Case Regime: Positive Gamma + Vol Crush: Pin & Grind
+- 0DTE vs. Multi-Expiry Divergence: Ironclad Compression (0DTE + / Multi +) (0DTE: $0.14B vs. Multi: $3.83B)
+- Crowded Hedge Unwind / Vanna Squeeze: INACTIVE: Normal Positioning — Put skew and IV percentile are below crowded-hedge thresholds; standard gamma wall mechanics govern intraday flow.
+- Spot-Relative Charm Bias: Charm: Call Unwind Drag (Near Call Wall) — Spot sits closer to the 7070 Call Wall (3.8 pts away vs. 16.2 pts to Put Wall); afternoon call delta decay forces dealers to sell long futures hedges into the close.
+- Net Dealer GEX: $3.83B (2% Negative Gamma)
+- Flow & Skew Read: Call/Put Pressure -0.134 | 25D Risk Reversal 0.6%
+- Structural Takeaway: Dealers are net long gamma; they buy dips and sell rips, suppressing volatility and pulling price toward max-gamma walls. Both 0DTE and multi-expiry gamma reinforce the same pinning strikes; realized volatility stays compressed.
 
-    <div class="plan-section">
-      <h4>Part 2: Critical Pivot Zones</h4>
-      <ul>
-        <li><strong>Primary Resistance (Call Walls):</strong> 7070 (131.4M), 7075 (19.6M)</li>
-        <li><strong>Multi-Expiry Gamma Flip:</strong> 6,225.00 | <strong>0DTE Gamma Flip:</strong> 7,070.00</li>
-        <li><strong>Primary Support (Put Walls):</strong> 7050 (0.5M), 7030 (0.0M)</li>
-      </ul>
-    </div>
+PART 2: CRITICAL PIVOT ZONES
+- Primary Resistance (Call Walls): 7070 (126.2M), 7075 (18.3M)
+- Multi-Expiry Gamma Flip: 6,225.00 | 0DTE Gamma Flip: 7,070.00
+- Primary Support (Put Walls): 7050 (0.5M), 7030 (0.0M)
 
-    <div class="plan-section">
-      <h4>Part 3: Execution Scenarios &amp; Invalidation</h4>
-      <ul>
-        <li><strong>Bullish Scenario:</strong> Buy pullbacks toward Put Support for a slow vanna/charm grind toward 7,070.</li>
-        <li><strong>Bearish Scenario:</strong> Fade rallies into 7,070 unless spot breaks and holds below 6,225.00.</li>
-        <li><strong>Base Case Invalidation:</strong> Break and hold below the gamma flip (6,225.00).</li>
-      </ul>
-    </div>
+PART 3: EXECUTION SCENARIOS & ALIGNED 0DTE STRUCTURES
+- Bullish Scenario: Reclaim 6,225.00 or bounce off major Put Wall (7050) on vanna/IV crush -> target 7070.
+- Bearish Scenario: Acceptance below primary Put Wall (7050) -> accelerated liquidity vacuum toward lower put strikes.
+- Primary 0DTE Structure: Bearish Call Credit Spread (Call Wall Pin & Charm Fade) -> Sell 7070 Call / Buy 7085 Call
+- Live Chain Pricing & Greeks: 2DTE (2026-12-14) | Sell 7070C (+0.03Δ) / Buy 7085C (+0.00Δ) | Est. Credit: $8.40 ($840 max profit / $660 max risk) | Breakeven: 7,078.40 | Net Delta: -0.033Δ
+- Structure Invalidation: High-volume acceptance above 7070.
+- Secondary 0DTE Structure: Iron Condor (7035/7050 Puts & 7070/7085 Calls) if range compresses.
+- Base Case Invalidation: Break and hold below the gamma flip (6,225.00).
+====================================================================
+</pre>
   </div>
 </div>
 </body>
